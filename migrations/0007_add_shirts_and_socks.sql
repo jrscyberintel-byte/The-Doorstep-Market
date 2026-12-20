@@ -1,0 +1,18 @@
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_short_black_1500','Plain Short Sleeve Black Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_short_white_1500','Plain Short Sleeve White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_black_white_1500','Plain Long Sleeve Black and White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_light_blue_white_1500','Plain Long Sleeve Light Blue and White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_blue_white_1500','Plain Long Sleeve Blue and White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_pink_1500','Plain Long Sleeve Pink Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_red_white_1500','Plain Long Sleeve Red and White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_sky_blue_1500','Plain Long Sleeve Sky Blue Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_long_white_1500','Plain Long Sleeve White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_button_shirt_short_black_white_1500','Plain Short Sleeve Black and White Button Shirt','Clothing',1500.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_mid_blue_350','Plain Mid Length Blue Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_mid_grey_350','Plain Mid Length Grey Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_mid_red_350','Plain Mid Length Red Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_mid_white_black_striped_350','Plain Mid Length White and Black Striped Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_mid_white_350','Plain Mid Length White Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_ankle_black_350','Plain Ankle Length Black Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_ankle_grey_350','Plain Ankle Length Grey Socks','Clothing',350.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('cl_socks_ankle_white_350','Plain Ankle Length White Socks','Clothing',350.0,0.0,'KSh');

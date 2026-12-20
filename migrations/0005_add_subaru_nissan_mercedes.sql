@@ -1,0 +1,24 @@
+-- Adds Subaru, Nissan and Mercedes-Benz cars. Safe to re-run.
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_brz','Subaru BRZ','Cars',5000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_exiga','Subaru Exiga','Cars',3500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_forester','Subaru Forester','Cars',5000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_levorg','Subaru Levorg','Cars',7000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_legacy','Subaru Legacy','Cars',5240000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_impreza','Subaru Impreza','Cars',4200000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_outback','Subaru Outback','Cars',6000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_stella','Subaru Stella','Cars',2300000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_wrx','Subaru WRX','Cars',7000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('subaru_xv','Subaru XV','Cars',5000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_dualis','Nissan Dualis','Cars',1250000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_juke','Nissan Juke','Cars',2500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_march','Nissan March','Cars',820000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_note','Nissan Note','Cars',2300000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_serena','Nissan Serena','Cars',4300000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_sylphy','Nissan Sylphy','Cars',3500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_teana','Nissan Teana','Cars',1500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_tiida','Nissan Tiida','Cars',650000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_wingroad','Nissan Wingroad','Cars',3100000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('nissan_xtrail','Nissan X-Trail','Cars',2500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('mercedes_a_class','Mercedes-Benz A-Class','Cars',8500000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('mercedes_c_class','Mercedes-Benz C-Class','Cars',10000000.0,0.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('mercedes_e_class','Mercedes-Benz E-Class','Cars',21000000.0,0.0,'KSh');

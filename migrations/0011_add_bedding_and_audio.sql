@@ -1,0 +1,22 @@
+-- Bedding, earbuds and headphones (replaces placeholder bedding)
+DELETE FROM products WHERE id='hd_bedding';
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_velvet','Soft Velvet Woolen Duvet Blanket','Bedding',15000.0,22.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_starry','Starry Sky 4pc Duvet Comforter Set (Comforter, Sheet & 2 Pillowcases)','Bedding',5000.0,17.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_stripe','6x6 Striped Cotton Duvet Cover Set, White (4pcs)','Bedding',5900.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_mattress','Deep Pocket Mattress Cover Set 6x6 with 2 Pillowcases (100% Cotton)','Bedding',4800.0,14.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_pillows','Set of 2 Bed Pillows','Bedding',3000.0,23.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_whiteduvet','White Cotton Duvet 4pcs (Duvet, Bedsheet & 2 Pillowcases)','Bedding',7000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('bd_winwolf','Winwolf 4pc Bedding Set, Little Bear Pattern (Anti-Mite, Brushed Fabric)','Bedding',7000.0,22.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_eageat','EAGEAT Wireless Earpods Bluetooth 5.0 Earphones','Earbuds',3700.0,13.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_itelbudsgo','Itel BudsGo True Wireless Earbuds (6hr Playtime, 24hr with Case, AI Translation)','Earbuds',4900.0,10.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_lavchic','Lavchic Open-Ear Clip-On Bluetooth Earbuds (Black)','Earbuds',6800.0,28.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_rrm10','RichRipple M10 LED Display Bluetooth Earbuds, 9D Stereo (Black)','Earbuds',1500.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_rrsingle','RichRipple Single Bluetooth Earbud, Sport Wireless Headset','Earbuds',1300.0,35.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_hook1','Wireless Bluetooth Ear-Hook Earphones, HiFi Stereo, Smart Touch Sports Headphones','Earbuds',4900.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_hook2','Wireless Bluetooth Ear-Hook Earphones, HiFi Stereo, Smart Touch Sports Headphones (Style 2)','Earbuds',5000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('eb_sports54','Wireless Sports Earbuds Bluetooth 5.4, Open-Ear Earhook, 48H Battery (Black)','Earbuds',5000.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('hp_2026','2026 New Launch Over-Ear Bluetooth Headphones','Headphones',6000.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('hp_bt53','Bluetooth 5.3 Over-Ear Headphones, 40mm Driver, 20H Playtime, Foldable','Headphones',6300.0,28.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('hp_fold','Foldable Wireless Bluetooth 5.0 Over-Ear Gaming Headset','Headphones',5600.0,23.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('hp_enc54','Over-Ear Bluetooth 5.4 Headphones, ENC Noise Cancelling, Wired/Wireless Dual Mode','Headphones',6000.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('hp_rgb','Bluetooth 5.4 Over-Ear Headphones with RGB LED Light, Type-C & 3.5mm AUX (Black Graffiti)','Headphones',10000.0,29.0,'KSh');

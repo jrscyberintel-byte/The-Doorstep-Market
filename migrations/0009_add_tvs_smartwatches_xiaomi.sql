@@ -1,0 +1,24 @@
+-- Real TVs, smartwatches and Xiaomi phones (replaces placeholder TVs)
+DELETE FROM products WHERE id='tv_32';
+DELETE FROM products WHERE id='tv_55';
+DELETE FROM products WHERE id='tv_43';
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_amtec32','Amtec 32" Frameless Android LED Smart TV with Bluetooth (1 Year Warranty)','TVs & Audio',18700.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_amtec43','Amtec 43" FHD Smart Android Frameless TV (Netflix, YouTube, Bluetooth)','TVs & Audio',35000.0,12.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_amtec50','Amtec 50" Full HD Vidaa OS Smart TV','TVs & Audio',45000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_skyworth50','Skyworth 50Q6500H 50" 4K QLED Smart Google TV','TVs & Audio',69000.0,9.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_visionplus50','Vision Plus VP8850QV 50" QLED 4K Smart TV (Free Wall Mount)','TVs & Audio',49900.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_vitron32','Vitron HTC3288QS 32" QLED Smart Android TV','TVs & Audio',25000.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tv_vitron50','Vitron HTC5008FS 50" Full HD Smart Android TV','TVs & Audio',39900.0,14.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_besundy','Besundy Rugged Smart Watch for Men (Bluetooth Calls, 100+ Sports Modes)','Smartwatches',14000.0,29.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_series10','Series 10 2-in-1 Smartwatch with Wireless Bluetooth Earbuds','Smartwatches',5000.0,24.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_fulltouch','Full Touch Screen Bluetooth Call Smartwatch (Android & iOS, White)','Smartwatches',5600.0,26.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_nfc_ecg','NFC Bluetooth Call Smart Watch for Men with ECG Health Monitor','Smartwatches',8900.0,24.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_oraimo6pro','Oraimo Watch 6 Pro 1.69" Full Touch Smart Watch','Smartwatches',9700.0,19.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_oraimonova2','Oraimo Watch Nova 2 Lite 1.93" AMOLED Smart Watch','Smartwatches',6000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_series9','Series 9 Bluetooth Calling Full Touch Smart Watch (Android & iOS)','Smartwatches',3200.0,35.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('sw_bp_hr','Smart Watch with Blood Pressure & Heart Rate Monitor (Android & iOS)','Smartwatches',3800.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('xi_redmi15c','Xiaomi Redmi 15C 6.9" 8GB RAM + 256GB','Xiaomi',37000.0,19.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('xi_redmi17','Xiaomi Redmi 17 4G 6.9" 6GB RAM + 256GB Dual SIM, 7500mAh','Xiaomi',37000.0,9.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('xi_a7pro','Xiaomi Redmi A7 Pro 6.9" 4GB RAM + 64GB, 6000mAh (2 Year Warranty + Free Earphones)','Xiaomi',35000.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('xi_pococ71','Xiaomi POCO C71 6.88" 3GB RAM + 64GB Dual SIM, 5200mAh','Xiaomi',27000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('xi_a7','Xiaomi Redmi A7 5.45" 3GB RAM + 64GB','Xiaomi',25000.0,12.0,'KSh');

@@ -1,0 +1,21 @@
+-- Tecno, Oppo and Infinix phones
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_camon50','Tecno CAMON 50 (up to 16GB RAM)','Tecno',50000.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_phantomvflip2','Tecno Phantom V Flip2 6.9" LTPO AMOLED 120Hz, 8GB RAM + 256GB','Tecno',110000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_pop20','Tecno POP 20 6.75" 4GB RAM + 64GB','Tecno',24000.0,30.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_pop20c','Tecno POP 20C 4G 6.78" 120Hz, 4GB RAM + 64GB, 5200mAh, Dual SIM','Tecno',30000.0,17.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_pova_curved2','Tecno POVA Curved 2 5G 6.78" 144Hz AMOLED, 12GB RAM + 256GB, 8000mAh 45W','Tecno',80000.0,13.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_spark50','Tecno Spark 50 4G 6.78" 4GB RAM (+8GB Extended) + 128GB, 6700mAh','Tecno',25500.0,12.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_spark50pro','Tecno Spark 50 Pro 6.78" 4GB RAM + 256GB','Tecno',50000.0,9.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_t102','Tecno T102 Dual SIM Feature Phone with FM Radio (Graphite Black)','Feature Phones',4500.0,11.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_t455','Tecno T455 3.0" Feature Phone with FM Radio & Opera Mini, 2000mAh','Feature Phones',4500.0,25.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('tc_t528','Tecno T528 Feature Phone with Bluetooth, 2500mAh (Black)','Feature Phones',3500.0,14.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_a6pro','Oppo A6 Pro 4G 6.57" 8GB RAM + 256GB, IP69, 80W Flash Charge, 7000mAh','Oppo',55000.0,13.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_a6x','Oppo A6x 6.75" 4GB RAM + 128GB, 120Hz, 6500mAh','Oppo',40000.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_reno15f','Oppo Reno 15 F 5G 6.57" 12GB RAM + 512GB, 7000mAh 80W SUPERVOOC','Oppo',75000.0,18.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_reno11f','Oppo Reno11 F 5G 6.7" 8GB RAM + 256GB, 64MP, 5000mAh','Oppo',65000.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_reno12f','Oppo Reno12 F 5G 6.67" 120Hz, 12GB RAM + 256GB, 50MP, 5000mAh','Oppo',65000.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('op_reno16','Oppo Reno16 5G 6.32" 8GB RAM + 256GB, 6700mAh 80W SUPERVOOC, Dual SIM','Oppo',95000.0,20.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('ix_hot70pro','Infinix Hot 70 Pro 6.78" 8GB RAM + 256GB, 6000mAh, 4G','Infinix',47000.0,19.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('ix_hot70','Infinix Hot 70 6.78" 4GB RAM + 128GB, 6000mAh, 4G','Infinix',35599.0,15.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('ix_note50pro','Infinix Note 50 Pro 6.78" 8GB RAM + 256GB','Infinix',50000.0,16.0,'KSh');
+INSERT OR REPLACE INTO products (id,name,category,price,discount,currency) VALUES ('ix_smart20','Infinix Smart 20 6.7" 4GB RAM + 64GB','Infinix',27000.0,30.0,'KSh');
