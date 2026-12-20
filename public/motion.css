@@ -1,0 +1,71 @@
+/* The DoorStep Market motion graphics. Every effect is disabled for visitors who prefer reduced motion. */
+@media (prefers-reduced-motion:no-preference){
+.mo-aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.mo-aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;opacity:.38;will-change:transform}
+.mo-aurora i:nth-child(1){background:radial-gradient(circle,#3f5023 0,transparent 68%);left:-15vmax;top:-12vmax;animation:mo-d1 22s ease-in-out infinite alternate}
+.mo-aurora i:nth-child(2){background:radial-gradient(circle,#556b2f 0,transparent 68%);right:-20vmax;top:18vh;opacity:.22;animation:mo-d2 28s ease-in-out infinite alternate}
+.mo-aurora i:nth-child(3){background:radial-gradient(circle,#3f5023 0,transparent 68%);left:15vw;bottom:-25vmax;opacity:.25;animation:mo-d3 26s ease-in-out infinite alternate}
+.mo-aurora i:nth-child(4){background:radial-gradient(circle,#5f7a28 0,transparent 68%);right:10vw;bottom:-30vmax;width:40vmax;height:40vmax;opacity:.14;animation:mo-d1 30s ease-in-out infinite alternate-reverse}
+@keyframes mo-d1{to{transform:translate(18vw,14vh) scale(1.25)}}
+@keyframes mo-d2{to{transform:translate(-22vw,-10vh) scale(.85)}}
+@keyframes mo-d3{to{transform:translate(20vw,-18vh) scale(1.2)}}
+.mo-cv{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.mo-bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:9999;background:linear-gradient(90deg,#3f5023,#556b2f,#5f7a28);box-shadow:0 0 12px #556b2f;pointer-events:none}
+.mo-spot{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(95,122,40,.22),transparent 65%);opacity:0;transition:opacity .4s;will-change:transform}
+.mo-spot.on{opacity:1}
+/* reveal on scroll */
+.mo .mo-rv{opacity:0;transform:translateY(16px);transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .5s cubic-bezier(.22,.61,.36,1)}
+.mo .mo-rv.in{opacity:1;transform:none}
+.mo .mo-rv.in.mo-tilting{transition:transform .12s ease-out,box-shadow .3s}
+/* 3D tilt + glare */
+.mo-t{position:relative}.mo-tilting{will-change:transform}
+.mo-t::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.35),transparent 55%)}
+.mo-t:hover::after{opacity:1}
+.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.07) translateY(-3px)}
+/* hero */
+.hero h1{background:linear-gradient(100deg,#202419 0%,#5f7a28 30%,#556b2f 55%,#202419 80%);background-size:100% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;}
+#hi{animation:mo-float 5s ease-in-out infinite;filter:drop-shadow(0 24px 40px rgba(85,107,47,.35));will-change:transform}
+@keyframes mo-float{50%{translate:0 -14px;rotate:1.2deg}}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:6%;top:50%;width:46%;aspect-ratio:1;translate:0 -50%;border-radius:50%;border:2px dashed rgba(85,107,47,.35);animation:mo-rot 24s linear infinite;pointer-events:none}
+.hero:after{content:"";position:absolute;right:12%;top:50%;width:34%;aspect-ratio:1;translate:0 -50%;border-radius:50%;background:radial-gradient(circle,rgba(85,107,47,.35),transparent 65%);animation:mo-breathe 4s ease-in-out infinite;pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+@keyframes mo-rot{to{rotate:360deg}}@keyframes mo-breathe{50%{scale:1.18;opacity:.6}}
+/* promo + marquee */
+.promo-bar{position:relative;overflow:hidden}
+.promo-bar:before{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-160%) skewX(-20deg);animation:mo-sweep 5s ease-in-out infinite;pointer-events:none}
+.btn:after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-160%) skewX(-20deg);opacity:0;pointer-events:none}
+.btn:hover:after{opacity:1;animation:mo-sweep 1s ease-out 1}
+.promo-bar span{animation:mo-pill 2s ease-in-out infinite}
+@keyframes mo-sweep{0%{transform:translateX(-160%) skewX(-20deg)}55%,100%{transform:translateX(420%) skewX(-20deg)}}
+@keyframes mo-pill{50%{opacity:.82}}
+.mo-marquee{overflow:hidden;margin:10px 0 0;padding:9px 0;border-radius:99px;border:1px solid rgba(85,107,47,.2);background:#fff;color:#556b2f;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mo-marquee div{display:flex;width:max-content;gap:34px;animation:mo-mq 38s linear infinite;font-weight:700;font-size:13px;letter-spacing:.06em;white-space:nowrap}
+.mo-marquee:hover div{animation-play-state:paused}
+@keyframes mo-mq{to{transform:translateX(-50%)}}
+/* buttons */
+.btn{position:relative;overflow:hidden;transition:transform .2s,box-shadow .3s}.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 10px 28px rgba(95,122,40,.45)}.btn:active{transform:scale(.96)}
+.mo-rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:mo-rp .6s ease-out forwards;pointer-events:none}
+@keyframes mo-rp{to{transform:scale(1);opacity:0}}
+/* section headings */
+.hs-h h2{position:relative;display:inline-block}
+.hs-h h2:after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:100%;border-radius:3px;background:linear-gradient(90deg,#5f7a28,#556b2f);transform:scaleX(0);transform-origin:0 50%;transition:transform 1s .3s cubic-bezier(.2,.7,.2,1)}
+.hs.in .hs-h h2:after{transform:scaleX(1)}
+/* flash sale */
+.hs-flash{position:relative}
+.hs-flash:before{content:"";position:absolute;inset:-2px;border-radius:28px;padding:2px;pointer-events:none;background:linear-gradient(120deg,#5f7a28,#556b2f 50%,#3f5023);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:mo-glow 3s ease-in-out infinite}
+@keyframes mo-glow{50%{opacity:.55}}
+.cd b:last-child{animation:mo-tick 1s steps(1) infinite}@keyframes mo-tick{0%{transform:scale(1.12)}30%{transform:none}}
+.hs-flash .tag.fl{animation:mo-shake 3s ease-in-out infinite}
+@keyframes mo-shake{0%,86%,100%{transform:none}90%{transform:rotate(-8deg) scale(1.1)}94%{transform:rotate(8deg) scale(1.1)}}
+.live:before{box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pl 1.2s infinite,mo-ping 1.2s infinite}
+@keyframes mo-ping{to{box-shadow:0 0 0 9px rgba(255,255,255,0)}}
+@media (max-width:700px){.mo .mo-rv{transform:translateY(8px)}}
+.mo-lite .mo-aurora i,.mo-lite .hero:before,.mo-lite .hero:after,.mo-lite #hi,.mo-lite .mo-marquee div{animation:none}
+/* confetti canvas */
+.mo-conf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10000}
+}
+@media (prefers-reduced-motion:reduce){.mo-aurora,.mo-cv,.mo-bar,.mo-spot,.mo-marquee{display:none}}
+
+/* render only what is on screen: big speed-up for the long product grid */
+.cat{content-visibility:auto;contain-intrinsic-size:auto 900px}

@@ -1,0 +1,17 @@
+# Cloudflare Pages caching and security headers
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/*.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+  Link: </images/iPhone_17_Pro_Max.webp>; rel=preload; as=image
+/index.html
+  Link: </images/iPhone_17_Pro_Max.webp>; rel=preload; as=image
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

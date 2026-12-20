@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>The DoorStep Market | Online Store</title>
+<link rel="preload" as="image" href="images/iPhone_17_Pro_Max.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap"></noscript>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg1:#051f20;--bg2:#163832;--tx:#f4fbf8;--mute:#b9d3c3;--glass:rgba(255,255,255,.08);--bd:rgba(255,255,255,.18);--acc:#8eb69b;--acc2:#8eb69b;--tile:#f4f9f7;--ink:#1e2f27}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg1:#edf8f3;--bg2:#e0f3ea;--tx:#22342c;--mute:#5c6e66;--glass:rgba(255,255,255,.55);--bd:rgba(255,255,255,.9);--tile:#fff}}
+:root[data-theme="dark"]{--bg1:#051f20;--bg2:#163832}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;font-family:Sora,system-ui,sans-serif;color:var(--tx);background:linear-gradient(160deg,var(--bg1),var(--bg2));min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;opacity:.55}
+body:before{width:620px;height:620px;background:#235347;top:-80px;left:-80px}
+body:after{width:380px;height:380px;background:#67b792;bottom:-100px;right:-60px;opacity:.4}
+.g{background:var(--glass);border:1px solid var(--bd);border-radius:22px;box-shadow:0 8px 32px rgba(18,37,28,.28),inset 0 1px 0 rgba(255,255,255,.25)}
+.w{max-width:1160px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin:12px auto;display:flex;align-items:center;gap:14px;padding:10px 16px;max-width:1160px;width:calc(100% - 24px)}
+nav b{font-size:20px;letter-spacing:-.5px;margin-right:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--tx)}
+input.s{background:var(--glass);border:1px solid var(--bd);border-radius:99px;padding:9px 14px;color:var(--tx);font:inherit;font-size:13px;width:170px}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.btn{background:linear-gradient(120deg,var(--acc),var(--acc2));border:0;color:#fff;padding:11px 20px;border-radius:99px;font-weight:600;font-size:14px}
+.ic{background:var(--glass);border:1px solid var(--bd);border-radius:99px;padding:9px 14px;font-size:14px;position:relative}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center;padding:36px;margin-top:10px;overflow:hidden}
+.hero h1{font-size:clamp(34px,5.5vw,62px);line-height:1.02;letter-spacing:-2px;margin:0 0 14px}
+.hero p{color:var(--mute);line-height:1.6;max-width:42ch}
+.hero img{width:100%;max-height:440px;object-fit:contain;border-radius:18px;background:var(--tile)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.perks div{padding:14px;font-size:13px;color:var(--mute)}
+.perks b{display:block;color:var(--tx);font-size:14px;margin-bottom:3px}
+h2{font-size:26px;letter-spacing:-.8px;margin:34px 0 4px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:var(--glass);border:1px solid var(--bd);border-radius:99px;padding:7px 15px;font-size:13px}
+.chip[aria-pressed=true]{background:linear-gradient(120deg,var(--acc),var(--acc2));color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px}
+.card{padding:12px;display:flex;flex-direction:column;gap:6px}
+.card .im{aspect-ratio:1;background:var(--tile);border-radius:16px;display:grid;place-items:center;padding:10px;position:relative}
+.card img{max-width:100%;max-height:100%;object-fit:contain}
+.tag{position:absolute;top:8px;left:8px;background:#b3ce7e;color:#fff;font-size:11px;padding:3px 9px;border-radius:99px;font-weight:600}
+.card h3{margin:6px 4px 0;font-size:16px}
+.card small{color:var(--mute);margin:0 4px;font-size:12px}
+.pr{display:flex;align-items:center;justify-content:space-between;margin:6px 4px 2px}
+.pr b{font-size:18px}.pr s{color:var(--mute);font-size:12px;margin-left:6px}
+.promo{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:30px 34px;margin:34px 0;flex-wrap:wrap}
+.promo h2{margin:0;font-size:32px}
+.brands{display:flex;gap:12px;flex-wrap:wrap}
+.brands button{padding:14px 26px;font-weight:600}
+form.nl{display:flex;gap:10px;flex-wrap:wrap;padding:26px;align-items:center;justify-content:space-between;margin:34px 0}
+form.nl input{flex:1;min-width:200px;background:var(--glass);border:1px solid var(--bd);border-radius:99px;padding:12px 16px;color:var(--tx);font:inherit}
+footer{padding:28px 0 40px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#dr{position:fixed;top:0;right:0;height:100%;width:min(400px,100%);transform:translateX(105%);transition:transform .3s;z-index:40;padding:20px;display:flex;flex-direction:column;border-radius:22px 0 0 22px;padding-top:calc(20px + env(safe-area-inset-top,0px));background:var(--bg2)}
+#dr.o{transform:none}
+#items{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.it{display:flex;gap:10px;align-items:center;padding:8px}
+.it img{width:52px;height:52px;object-fit:contain;background:var(--tile);border-radius:10px}
+.it div{flex:1;font-size:13px}
+.q button{width:24px;height:24px;border-radius:50%;border:1px solid var(--bd);background:var(--glass)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);padding:12px 20px;z-index:50;transition:transform .3s;font-size:14px}
+#toast.o{transform:translate(-50%,0)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:22px}.perks{grid-template-columns:1fr 1fr}nav a:not(.account-link){display:none}input.s{width:90px}.account-link{display:inline-flex!important;padding:8px 10px;font-size:12px;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+footer{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;padding:24px 4px;margin-top:26px;color:var(--mute);font-size:12px}
+.footerlinks{display:flex;gap:10px 16px;flex-wrap:wrap;max-width:760px}.footerlinks a{color:var(--mute);text-decoration:none}.footerlinks a:hover{color:var(--tx)}
+
+/* The DoorStep Market — blue & white liquid-glass theme */
+:root{
+  color-scheme:light;
+  --bg1:#f2faf3;
+  --bg2:#c9e5d0;
+  --tx:#0b2b26;
+  --mute:#46675b;
+  --glass:rgba(255,255,255,.58);
+  --bd:rgba(255,255,255,.88);
+  --acc:#235347;
+  --acc2:#8eb69b;
+  --tile:#f4fbf5;
+  --ink:#0b2b26;
+}
+:root[data-theme="dark"]{
+  color-scheme:light;
+  --bg1:#f2faf3;--bg2:#c9e5d0;--tx:#0b2b26;--mute:#46675b;
+  --glass:rgba(255,255,255,.58);--bd:rgba(255,255,255,.88);
+  --acc:#235347;--acc2:#8eb69b;--tile:#f4fbf5;--ink:#0b2b26;
+}
+body{
+  color:var(--tx);
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(141,201,173,.30),transparent 38%),
+    radial-gradient(ellipse at 88% 82%,rgba(93,179,139,.17),transparent 36%),
+    linear-gradient(145deg,#f2faf3 0%,#daf1de 48%,#c9e5d0 100%);
+}
+body:before{background:radial-gradient(circle,#8eb69b 0,transparent 68%);opacity:.30}
+body:after{background:radial-gradient(circle,#235347 0,transparent 68%);opacity:.16}
+.g{
+  background:rgba(255,255,255,.56);
+  border:1px solid rgba(255,255,255,.92);
+  
+  
+  box-shadow:0 12px 38px rgba(63,118,92,.12),inset 0 1px 0 rgba(255,255,255,.96);
+}
+nav.g{
+  background:rgba(255,255,255,.72);
+  border-color:rgba(255,255,255,.96);
+  box-shadow:0 10px 32px rgba(68,129,101,.12),inset 0 1px 0 #fff;
+}
+nav b{color:#0b2b26}
+nav a{color:#46675b}
+nav a:hover{color:#235347}
+input.s,form.nl input{
+  color:#0b2b26;background:rgba(255,255,255,.68);
+  border:1px solid rgba(158,200,180,.42);
+  box-shadow:inset 0 1px 2px rgba(50,97,75,.04);
+}
+input.s::placeholder,form.nl input::placeholder{color:#6f8f80}
+.btn{
+  background:linear-gradient(120deg,#163832,#235347);
+  color:#fff;box-shadow:0 7px 18px rgba(76,162,122,.22);
+}
+.btn:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.ic,.chip{
+  color:#163832;background:rgba(255,255,255,.62);
+  border:1px solid rgba(255,255,255,.92);
+  box-shadow:0 5px 18px rgba(63,118,92,.07),inset 0 1px 0 #fff;
+}
+.chip[aria-pressed=true]{background:linear-gradient(120deg,#235347,#8eb69b);color:#fff}
+.hero,.promo,form.nl,.card,.perks div{
+  background:rgba(255,255,255,.48);
+  border:1px solid rgba(255,255,255,.82);
+  
+  
+  box-shadow:0 12px 34px rgba(65,117,93,.09),inset 0 1px 0 rgba(255,255,255,.95);
+}
+.hero{border-radius:28px}
+.hero h1,h2,.card h3,.pr b{color:#0b2b26}
+.hero p,.sub,.perks div,.card small{color:#46675b}
+.card{border-radius:22px}
+.card .im{background:rgba(248,252,250,.92);border:1px solid rgba(255,255,255,.95)}
+.tag{box-shadow:0 4px 12px rgba(32,68,51,.14)}
+#dr{
+  color:#0b2b26;background:rgba(243,251,247,.88);
+  border:1px solid rgba(255,255,255,.95);
+  
+  
+  box-shadow:-14px 0 45px rgba(56,106,83,.16);
+}
+#dr .g{background:rgba(255,255,255,.72)}
+.it{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);border-radius:16px}
+.it div{color:#163832}
+.q button{color:#163832;background:rgba(255,255,255,.8);border-color:#b7d4bf}
+#toast{color:#0b2b26;background:rgba(255,255,255,.86);border:1px solid #fff;box-shadow:0 8px 28px rgba(50,100,77,.16);border-radius:16px}
+footer{color:#46675b}
+.footerlinks a{color:#46675b}
+.footerlinks a:hover{color:#235347}
+a{transition:color .18s ease}
+button,.btn,.ic,.chip,.card,.g{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+@media(hover:hover){
+  .card:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(65,117,93,.14),inset 0 1px 0 #fff}
+}
+:focus-visible{outline-color:#235347}
+
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:#235347;text-decoration:underline}a.im{text-decoration:none}.cat{margin:0 0 38px}.cat-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid rgba(73,155,117,.18)}.cat-h h2{margin:0;font-size:24px}.cat-h span{color:#46675b;font-size:13px}.cat-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+
+/* Category image tiles */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 10px}
+.cat-tile{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;padding:18px 14px 16px;text-decoration:none;color:#0b2b26;cursor:pointer;font:inherit;text-align:center;border-radius:24px;background:linear-gradient(160deg,rgba(218,241,222,.9),rgba(142,182,155,.55))!important}
+.cat-tile .ci{height:210px;width:100%;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr);place-items:center;margin:0}
+.cat-tile img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(5,31,32,.28));transition:transform .25s ease}
+.cat-tile b{font-size:17px;letter-spacing:-.3px;color:#051f20}
+.cat-tile span:not(.ci){font-size:12px;color:#235347;margin-top:-8px}
+@media(hover:hover){.cat-tile:hover img{transform:translateY(-6px) scale(1.04)}}
+@media(max-width:760px){.cats{grid-template-columns:1fr 1fr}.cat-tile .ci{height:150px}}
+
+/* Brand logo tiles */
+.brand-h{font-size:16px;margin:22px 0 10px;color:#235347;letter-spacing:-.2px}
+.brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
+.brand-tile{padding:0!important;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;font:inherit;border-radius:20px!important;text-align:center}
+.brand-tile img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.brand-tile span{padding:9px 6px 10px;font-size:13px;font-weight:600;color:#0b2b26}
+@media(hover:hover){.brand-tile:hover img{filter:brightness(1.12)}}
+@media(max-width:760px){.brand-grid{grid-template-columns:repeat(3,1fr);gap:10px}}
+
+/* Home sections */
+.promo-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px 16px;margin:6px auto 0;font-size:13px;font-weight:600;text-align:center}
+.promo-bar span{background:#235347;color:#fff;border-radius:99px;padding:3px 12px;font-size:12px}
+.hs{margin:30px 0 8px}.hs-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.hs-h h2{margin:0}.hs-h .sub{margin:2px 0 0}
+.hs-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,230px);gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x proximity}.hs-row .card{scroll-snap-align:start}
+.live{display:inline-flex;align-items:center;gap:6px;background:#9bb566;color:#fff;border-radius:99px;padding:3px 11px;font-size:12px;font-weight:700;vertical-align:middle;margin-left:6px}.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:pl 1.2s infinite}
+@keyframes pl{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.live:before{animation:none}}
+.cd{display:flex;gap:6px;font-weight:700}.cd b{background:#163832;color:#fff;border-radius:10px;padding:6px 9px;min-width:42px;text-align:center;font-size:15px}
+.hs-flash{background:linear-gradient(160deg,rgba(242,247,233,.55),rgba(255,255,255,.3));border-radius:26px;padding:16px 16px 4px}
+.tag.fl{background:#9bb566}
+</style><link rel="stylesheet" href="glass-theme.css">
+<script>document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&!t.dataset.fb){t.dataset.fb=1;t.src="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#1a1a1a"/><text x="200" y="210" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#a3a3a3">Image coming soon</text></svg>')}},true)</script>
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("mo")</script><link rel="stylesheet" href="motion.css"></head><body>
+<nav class="g"><b><a href="index.html"><img class="logo-img" src="images/logo.webp" alt="The DoorStep Market"></a></b><a href="#shop">Shop</a><a href="index.html?cat=Deals#shop" onclick="event.preventDefault();flt('Deals')">Deals</a><a href="#trade">Brands</a><input class="s" id="q" placeholder="Search products" aria-label="Search"><a class="ic account-link" id="accountLink" href="account.html" aria-label="Your account">♙ <span>Account</span></a><button class="ic" id="cb" aria-label="Open cart">Cart <span id="cn">0</span></button></nav>
+<div class="w">
+<div class="g promo-bar"><span>Festive Season</span>Up to 40% off in the Flash Sale &middot; discounts on every product &middot; new deals added daily</div>
+<section class="g hero"><div><h1>iPhone 17 Pro Max in Cosmic Orange</h1><p>The newest Pro lineup, plus every iPhone since the 6, Samsung Galaxy S, Z Flip and Z Fold, PlayStation and Xbox consoles, and a growing library of games. Compare, filter and buy in a few taps.</p><div class="row"><button class="btn" onclick="add('17pm')">Add to cart</button><a href="#shop" onclick="event.preventDefault();flt('All')" class="ic" style="text-decoration:none;color:inherit">Browse everything</a></div></div><img id="hi" alt="iPhone 17 Pro Max in orange" src="images/iPhone_17_Pro_Max.webp" fetchpriority="high" decoding="async"></section>
+<div class="perks"><div class="g"><b>Delivery options</b>Confirmed on WhatsApp</div><div class="g"><b>Easy payment</b>M-Pesa Send Money</div><div class="g"><b>Customer support</b>Call +254 752 940 725</div><div class="g"><b>Returns</b>See our Return & Refund Policy</div></div>
+<div id="home-sections"></div>
+<h2 id="categories">Shop by category</h2><p class="sub">Jump straight into what you need.</p>
+<div class="cats"><button class="g cat-tile" onclick="flt('Smartphones')"><span class="ci"><img src="images/category_smartphones.webp" alt="Smartphones" loading="lazy" decoding="async"></span><b>Smartphones</b><span>iPhone, Samsung, Tecno, Oppo &amp; more</span></button><button class="g cat-tile" onclick="flt('Gaming')"><span class="ci"><img src="images/category_gaming.webp" alt="Gaming" loading="lazy" decoding="async"></span><b>Gaming</b><span>Consoles, controllers &amp; games</span></button><button class="g cat-tile" onclick="flt('Clothing')"><span class="ci"><img src="images/category_clothing.webp" alt="Clothing" loading="lazy" decoding="async"></span><b>Clothing</b><span>Shirts, jeans &amp; jackets</span></button><button class="g cat-tile" onclick="flt('Food & Groceries')"><span class="ci"><img src="images/category_groceries.webp" alt="Groceries" loading="lazy" decoding="async"></span><b>Groceries</b><span>Fresh food &amp; everyday essentials</span></button><button class="g cat-tile" onclick="flt('Cars')"><span class="ci"><img src="images/category_cars.webp" alt="Cars" loading="lazy" decoding="async"></span><b>Cars</b><span>BMW, Toyota, Mercedes &amp; more</span></button><button class="g cat-tile" onclick="flt('Motorcycles')"><span class="ci"><img src="images/category_motorcycles.webp" alt="Motorcycles" loading="lazy" decoding="async"></span><b>Motorcycles</b><span>Bikes &amp; scooters</span></button><button class="g cat-tile" onclick="flt('Snacks')"><span class="ci"><img src="images/category_snacks.webp" alt="Snacks" loading="lazy" decoding="async"></span><b>Snacks</b><span>Crisps, sweets &amp; treats</span></button><button class="g cat-tile" onclick="flt('School Supplies')"><span class="ci"><img src="images/category_school_supplies.webp" alt="School Supplies" loading="lazy" decoding="async"></span><b>School Supplies</b><span>Stationery &amp; back-to-school</span></button><button class="g cat-tile" onclick="flt('Baby & Kids')"><span class="ci"><img src="images/category_baby_kids.webp" alt="Baby &amp; Kids" loading="lazy" decoding="async"></span><b>Baby &amp; Kids</b><span>Nappies &amp; baby essentials</span></button></div>
+<h2 id="shop">Shop all products</h2><p class="sub">Browse by category, with the highest-priced items first. Filter by brand or line, or search by name.</p>
+<div class="chips" id="chips"></div><div id="grid"></div>
+<section class="g" id="wholesale" style="padding:22px;margin:22px 0"><h2 style="margin-top:0">Buying in bulk? Shop wholesale</h2><p class="sub">Shops, restaurants, schools, offices and resellers get volume discounts automatically, on top of our everyday prices.</p><table class="dsm-tiers"><thead><tr><th>Units of one product</th><th>Wholesale discount</th></tr></thead><tbody><tr><td>5 to 9</td><td>5% off</td></tr><tr><td>10 to 24</td><td>8% off</td></tr><tr><td>25 to 49</td><td>12% off</td></tr><tr><td>50 or more</td><td>15% off</td></tr></tbody></table><p class="sub">Minimum wholesale order KSh 20,000. Vehicles and jewellery are sold at retail prices. See the <a href="wholesale-terms-and-volume-discounts.html">Wholesale Terms</a>.</p><button class="btn" onclick="DSM.choose(false)">Choose wholesale or retail</button></section>
+<div class="g promo" id="deals"><div><h2>Up to 40% off, with savings on every product</h2><p class="sub" style="margin:6px 0 0">Festive promotions across phones, appliances, fashion, food and more.</p></div><button class="btn" onclick="flt('Deals')">Shop deals</button></div>
+<h2 id="trade">Shop by brand</h2><p class="sub">Pick a brand to see its products.</p><h3 class="brand-h">Smartphone brands</h3><div class="brand-grid"><button class="g brand-tile" onclick="flt('Apple')" aria-label="Shop Apple"><img src="images/brand_apple.webp" alt="Apple logo" loading="lazy" decoding="async"><span>Apple</span></button><button class="g brand-tile" onclick="flt('Samsung')" aria-label="Shop Samsung"><img src="images/brand_samsung.webp" alt="Samsung logo" loading="lazy" decoding="async"><span>Samsung</span></button></div><h3 class="brand-h">Gaming brands</h3><div class="brand-grid"><button class="g brand-tile" onclick="flt('PlayStation')" aria-label="Shop PlayStation"><img src="images/brand_playstation.webp" alt="PlayStation logo" loading="lazy" decoding="async"><span>PlayStation</span></button><button class="g brand-tile" onclick="flt('Xbox')" aria-label="Shop Xbox"><img src="images/brand_xbox.webp" alt="Xbox logo" loading="lazy" decoding="async"><span>Xbox</span></button></div><h3 class="brand-h">Vehicle brands</h3><div class="brand-grid"><button class="g brand-tile" onclick="flt('Yamaha')" aria-label="Shop Yamaha"><img src="images/brand_yamaha.webp" alt="Yamaha logo" loading="lazy" decoding="async"><span>Yamaha</span></button><button class="g brand-tile" onclick="flt('TVS')" aria-label="Shop TVS"><img src="images/brand_tvs.webp" alt="TVS logo" loading="lazy" decoding="async"><span>TVS</span></button><button class="g brand-tile" onclick="flt('Honda')" aria-label="Shop Honda"><img src="images/brand_honda.webp" alt="Honda logo" loading="lazy" decoding="async"><span>Honda</span></button><button class="g brand-tile" onclick="flt('BMW')" aria-label="Shop BMW"><img src="images/brand_bmw.webp" alt="BMW logo" loading="lazy" decoding="async"><span>BMW</span></button><button class="g brand-tile" onclick="flt('Bajaj')" aria-label="Shop Bajaj"><img src="images/brand_bajaj.webp" alt="Bajaj logo" loading="lazy" decoding="async"><span>Bajaj</span></button><button class="g brand-tile" onclick="flt('Subaru')" aria-label="Shop Subaru"><img src="images/brand_subaru.webp" alt="Subaru logo" loading="lazy" decoding="async"><span>Subaru</span></button><button class="g brand-tile" onclick="flt('Toyota')" aria-label="Shop Toyota"><img src="images/brand_toyota.webp" alt="Toyota logo" loading="lazy" decoding="async"><span>Toyota</span></button><button class="g brand-tile" onclick="flt('Mazda')" aria-label="Shop Mazda"><img src="images/brand_mazda.webp" alt="Mazda logo" loading="lazy" decoding="async"><span>Mazda</span></button><button class="g brand-tile" onclick="flt('Mercedes-Benz')" aria-label="Shop Mercedes-Benz"><img src="images/brand_mercedes.webp" alt="Mercedes-Benz logo" loading="lazy" decoding="async"><span>Mercedes-Benz</span></button><button class="g brand-tile" onclick="flt('Nissan')" aria-label="Shop Nissan"><img src="images/brand_nissan.webp" alt="Nissan logo" loading="lazy" decoding="async"><span>Nissan</span></button></div><h3 class="brand-h">More categories</h3><div class="brands" style="margin-top:12px"><button class="g" onclick="flt('Apple')">iPhone</button><button class="g" onclick="flt('Flip')">Galaxy Z Flip</button><button class="g" onclick="flt('Fold')">Galaxy Z Fold</button><button class="g" onclick="flt('Galaxy S')">Galaxy S</button><button class="g" onclick="flt('PlayStation')">PlayStation</button><button class="g" onclick="flt('Xbox')">Xbox</button><button class="g" onclick="flt('Games')">Games</button><button class="g" onclick="flt('Cars')">Cars</button><button class="g" onclick="flt('Motorcycles')">Motorcycles</button><button class="g" onclick="flt('Bakery')">Bakery</button><button class="g" onclick="flt('Personal Care')">Personal Care</button><button class="g" onclick="flt('Beverages')">Beverages</button><button class="g" onclick="flt('Groceries')">Groceries</button><button class="g" onclick="flt('Dairy &amp; Eggs')">Dairy &amp; Eggs</button><button class="g" onclick="flt('Clothing')">Jeans</button><button class="g" onclick="flt('School Supplies')">School Supplies</button></div>
+<form class="g nl" onsubmit="event.preventDefault();location.href='https://wa.me/254752940725?text='+encodeURIComponent('Please send me new-arrival alerts and offers by email: '+this.querySelector('input[type=email]').value)"><div><b>Get new-arrival alerts</b><div class="sub" style="margin:4px 0 0">Prices and launches, once a week.</div></div><input type="email" required placeholder="Your email address" aria-label="Email"><button class="btn">Subscribe on WhatsApp</button><label class="chk"><input type="checkbox" name="marketing_optin" required> <span>Yes, send me new-arrival alerts and offers by email. I can unsubscribe at any time. See our <a href="privacy-policy.html">Privacy Policy</a>.</span></label></form>
+<footer><span>© 2026 The DoorStep Market. Owned by Cybernest Technologies. All rights reserved.</span><span class="footerlinks"><a href="about-us.html">About us</a><a href="founder.html">Founder</a><a href="contact-information.html">Contact</a><a href="shipping-policy.html">Shipping</a><a href="return-refund-policy.html">Returns & refunds</a><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a><a href="cookie-policy.html">Cookies</a><a href="legal-notice.html">Legal notice</a><a href="accessibility-statement.html">Accessibility</a><a href="do-not-sell-or-share.html">Do not sell/share</a><a href="payment-information.html">Payments</a><a href="disclaimer.html">Disclaimer</a><a href="eula.html">EULA</a><a href="wholesale-terms-and-volume-discounts.html">Wholesale terms</a><a href="warranty-policy.html">Warranty</a><a href="cancellation-policy.html">Cancellation</a><a href="data-subject-request.html">Your data rights</a><a href="complaints-and-dispute-resolution.html">Complaints</a><a href="fraud-and-scam-warning.html">Scam warning</a><a href="faq.html">FAQ</a><a href="legal-center.html">All policies</a><a href="sitemap.html">Sitemap</a></span></footer></div>
+<aside id="dr" class="g" aria-label="Cart"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Your cart</h2><button class="ic" onclick="dr.classList.remove('o')">Close</button></div><div id="items"></div><div style="display:flex;justify-content:space-between;font-weight:600;margin-bottom:12px"><span>Total</span><span id="tot">KSh 0</span></div><div id="wsn" class="sub" role="status"></div><button class="btn" onclick="chk()">Checkout</button></aside>
+<div id="toast" class="g" role="status"></div>
+<script src="mode.js"></script><script src="products-data.js"></script><script>
+const $=s=>document.querySelector(s);let cat='All',cart={};try{cart=JSON.parse(localStorage.getItem('cybernestCart')||'{}');for(const k of Object.keys(cart))if(!P.some(p=>p[0]===k)||!(cart[k]>0))delete cart[k]}catch(e){cart={}}
+const fm=n=>n.toLocaleString('en-KE',{maximumFractionDigits:0});const pr=p=>p[5]?Math.round(p[4]*(1-p[5]/100)):p[4];const money=n=>'KSh '+fm(n);
+$('#hi').src=IM.iPhone_17_Pro_Max;
+$('#chips').innerHTML=['All','Smartphones','Gaming','Vehicles','Food & Groceries','Apple','Samsung','PlayStation','Xbox','Pro Max','Pro','Standard','SE and e','Flip','Fold','Galaxy S','Xiaomi','Tecno','Oppo','Infinix','Feature Phones','Smartwatches','Consoles','Controllers','Games','Cars','BMW','Toyota','Subaru','Nissan','Mercedes-Benz','Mazda','Honda','Yamaha','TVS','Bajaj','Motorcycles','Bakery','Personal Care','Beverages','Groceries','Dairy & Eggs','Fresh Produce','Meat & Poultry','Baby & Kids','Snacks','Clothing','Jewelry','School Supplies','Bedding','Earbuds','Headphones','TVs & Audio','Large Appliances','Small Appliances','Deals'].map(c=>`<button class="chip" aria-pressed="${c=='All'}" onclick="flt('${c}')">${c}</button>`).join('');
+const kes=p=>pr(p);
+
+const BR={'BMW':/^BMW/i,'Honda':/^Honda/i,'Yamaha':/^Yamaha/i,'TVS':/^TVS/i,'Bajaj':/^Bajaj/i};
+const GRP={'Vehicles':['Cars','Motorcycles'],'Smartphones':['Standard','Pro','Pro Max','SE and e','Flip','Fold','Galaxy S','Xiaomi','Tecno','Oppo','Infinix','Feature Phones'],'Gaming':['Consoles','Controllers','Games'],'Food & Groceries':['Bakery','Personal Care','Beverages','Groceries','Dairy & Eggs','Fresh Produce','Meat & Poultry','Baby & Kids','Snacks'],'Clothing & Jewelry':['Clothing','Jewelry'],'Phones & Accessories':['Standard','Pro','Pro Max','SE and e','Flip','Fold','Galaxy S','Xiaomi','Tecno','Oppo','Infinix','Feature Phones','Smartwatches','Earbuds'],'Entertainment':['TVs & Audio','Consoles','Headphones'],'Appliances':['Large Appliances','Small Appliances','TVs & Audio']};
+const grp=p=>p[0].startsWith('sg_')?'Samsung Galaxy':(['Standard','Pro','Pro Max','SE and e'].includes(p[2])?'iPhones':p[2]);
+const isApple=p=>grp(p)==='iPhones';
+const slug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function show(c){cat=c;document.querySelectorAll('.chip[aria-pressed],#chips .chip').forEach(x=>x.setAttribute('aria-pressed',x.textContent==c));draw()}
+function flt(c){$('#q').value='';show(c);history.pushState(null,'',location.pathname+(c=='All'?'':'?cat='+encodeURIComponent(c))+'#shop');land('results')}
+function land(id){const g=()=>{const t=document.getElementById(id);if(t)t.scrollIntoView({behavior:'instant'})};g();setTimeout(g,400)}
+function goShop(){if(location.hash!=='#shop')history.pushState(null,'',location.pathname+location.search+'#shop');land('results')}
+function card(p){return `<article class="g card"><a class="im" href="product.html?id=${p[0]}" aria-label="View details: ${p[1]}"><img alt="${p[1]}" loading="lazy" decoding="async" src="${IM[p[3]]}">${p[5]?`<span class="tag${p[6]=='Flash'?' fl':''}">${p[6]=='Flash'?'Flash ':''}-${p[5]}%</span>`:p[6]?`<span class="tag" style="background:#22c55e">${p[6]}</span>`:''}</a><h3><a href="product.html?id=${p[0]}">${p[1]}</a></h3><small>${p[2]}</small><div class="pr"><span><b>${money(pr(p))}</b>${p[5]?`<s>${money(p[4])}</s>`:''}</span><button class="btn" onclick="add('${p[0]}')">Add</button></div>${DSM.hint(p)}</article>`}
+function draw(){const q=$('#q').value.toLowerCase();const L=P.filter(p=>(cat=='All'||p[2]==cat||(GRP[cat]&&GRP[cat].includes(p[2]))||(BR[cat]&&BR[cat].test(p[1]))||(cat=='Samsung'&&p[0].startsWith('sg'))||(cat=='Apple'&&isApple(p))||(cat=='PlayStation'&&p[0].startsWith('ps_'))||(cat=='Xbox'&&p[0].startsWith('xb_'))||(cat=='Toyota'&&p[0].startsWith('toyota_'))||(cat=='Subaru'&&p[0].startsWith('subaru_'))||(cat=='Nissan'&&p[0].startsWith('nissan_'))||(cat=='Mercedes-Benz'&&p[0].startsWith('mercedes_'))||(cat=='Mazda'&&p[0].startsWith('mazda_'))||(cat=='Deals'&&p[5]))&&p[1].toLowerCase().includes(q));
+const head=`<p id="results" role="status" style="font-weight:700;margin:14px 0;scroll-margin-top:90px">Showing ${q?'search results':cat=='All'?'all products':cat} (${L.length})</p>`;
+if(!L.length){$('#grid').innerHTML=head+'<p class="sub">No products match. Try a different search or filter.</p>';return}
+const G={};L.forEach(p=>(G[grp(p)]=G[grp(p)]||[]).push(p));
+const names=Object.keys(G).sort((a,b)=>Math.max(...G[b].map(kes))-Math.max(...G[a].map(kes)));
+const nav=names.length>1?`<div class="cat-nav" aria-label="Jump to category">${names.map(n=>`<a class="chip" style="text-decoration:none" href="#cat-${slug(n)}">${n}</a>`).join('')}</div>`:'';
+$('#grid').innerHTML=head+nav+names.map(n=>{const items=G[n].slice().sort((a,b)=>kes(b)-kes(a));return `<section class="cat" id="cat-${slug(n)}"><div class="cat-h"><h2>${n}</h2><span>${items.length} item${items.length>1?'s':''} · highest price first</span></div><div class="grid">${items.map(card).join('')}</div></section>`}).join('')}
+function add(id){cart[id]=Math.min(DSM.max(),(cart[id]||0)+1);upd();toast(P.find(p=>p[0]==id)[1]+' added to cart')}
+function qty(id,d){cart[id]=Math.min(DSM.max(),cart[id]+d);if(cart[id]<1)delete cart[id];upd()}
+function setq(id,v){v=parseInt(v,10);cart[id]=Math.max(1,Math.min(DSM.max(),v||1));upd()}
+function upd(){Object.keys(cart).forEach(k=>{if(cart[k]>DSM.max())cart[k]=DSM.max()});let n=0,total=0;const h=Object.keys(cart).map(id=>{const p=P.find(x=>x[0]==id);n+=cart[id];const u=DSM.unit(p,cart[id]);total+=u*cart[id];return`<div class="g it"><img alt="" src="${IM[p[3]]}"><div><b>${p[1]}</b><br>${money(u)}${DSM.rate(p,cart[id])?' <small>(wholesale -'+DSM.rate(p,cart[id])+'%)</small>':''}</div><span class="q"><button onclick="qty('${id}',-1)" aria-label="Remove one">−</button> <input class="qi" type="number" min="1" max="${DSM.max()}" value="${cart[id]}" aria-label="Quantity" onchange="setq('${id}',this.value)"> <button onclick="qty('${id}',1)" aria-label="Add one">+</button></span></div>`}).join('');
+$('#items').innerHTML=h||'<p class="sub">Your cart is empty. Add a product to start.</p>';$('#cn').textContent=n;try{localStorage.setItem('cybernestCart',JSON.stringify(cart))}catch(e){}$('#tot').textContent=money(total);const wn=$('#wsn');if(wn)wn.textContent=DSM.isWholesale()&&total&&total<DSM.min?'Wholesale minimum order is KSh '+fm(DSM.min)+'. Add KSh '+fm(DSM.min-total)+' more to order at wholesale.':''}
+function chk(){if(!Object.keys(cart).length)return toast('Add an item before checkout');localStorage.setItem('cybernestCart',JSON.stringify(cart));location.href='checkout.html'}
+let tt;function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('o');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('o'),2200)}
+
+const SEC={"top": ["17pm", "16", "ps_5", "xb_ss", "dy_eggs30", "bv_cocacola4", "gr_rina5", "bk_pamp5", "cl_red_hoodie", "sn_krack_bbq", "tv_amtec43"], "flash": ["ps_4s", "xb_o", "14", "ps_c4", "bv_nescafe", "gr_avena5", "cl_black_hoodie", "ss_bag", "tv_vitron32", "sw_series9", "sw_bp_hr", "tc_pop20", "ix_smart20", "eb_rrsingle", "hp_2026", "rm_672"], "stock": ["dy_eggs30", "bv_quencher", "gr_rina5", "gr_avena5", "bk_w15", "bv_cocacola4", "mp_whole", "fp_potato"], "home": ["bd_winwolf", "bd_starry", "bd_stripe", "bd_velvet", "bd_whiteduvet", "bd_pillows"], "her": ["cl_leather_pants_red_female_17500", "cl_leather_pants_black_female_10500", "cl_leather_pants_green_female_17500", "cl_pink_hoodie", "cl_button_shirt_long_pink_1500", "cl_lb_1700", "jw_herringbone_chain", "jw_figaro_chain"], "his": ["cl_button_shirt_long_black_white_1500", "cl_blue_denim_jacket_3500", "cl_oldnavy_denim_jacket_4500", "cl_black_slim", "cl_black_hoodie", "cl_mn_bird_tee", "cl_leather_pants_black_unisex_12500", "cl_socks_mid_white_black_striped_350"], "connect": ["17pm", "16", "sg_s26u", "sg_f7", "tc_camon50", "tc_pova_curved2", "op_reno16", "op_reno15f", "ix_note50pro", "xi_redmi15c", "sw_oraimo6pro", "sw_besundy", "eb_itelbudsgo", "eb_lavchic"], "festive": ["tv_skyworth50", "tv_visionplus50", "tv_amtec50", "tv_amtec43", "tv_vitron50", "tv_amtec32", "ps_5s", "hp_bt53", "hp_rgb"], "big": ["lg_haier_hcr2031eed1", "lg_hisense_rd20dr4sa", "lg_hisense_ref094dr", "lg_midea_50tmg4g082", "lg_mika_mst58u31e3blem", "lg_ramtons_eb303", "lg_ramtons_rc806", "lg_ramtons_rf173", "lg_von_vart19dhs", "lg_von_vrt125drag"], "easy": ["rm_550", "rm_682", "rm_762", "rm_672"]};
+const SECDEF=[['top','Top Selling','Our customers\' favourites this week'],['flash','Flash Sale <span class="live">Live Now</span>','Deep discounts that disappear at midnight'],['stock','Stock Up for Shags','Food, drinks &amp; everyday essentials'],['home','Make Home Feel Special','Cosy bedding sets, pillows &amp; duvets'],['her','Her Holiday Look','Leather, denim, hoodies &amp; jewellery'],['his','His Holiday Look','Shirts, jackets, denim &amp; tees'],['connect','Stay Connected','Latest iPhone &amp; Samsung Galaxy phones'],['festive','Bring the Festive Vibe','TVs, speakers &amp; entertainment'],['big','Big Home Upgrades','Fridges, cookers &amp; more'],['easy','Make Life Easier','Everyday appliances for every home']];
+const CATLINK={stock:'Food & Groceries',home:'Bedding',connect:'Phones & Accessories',festive:'Entertainment',big:'Large Appliances',easy:'Small Appliances',her:'Clothing & Jewelry',his:'Clothing',flash:'Deals',top:'All'};
+function cd(){const n=new Date(),e=new Date(n);e.setHours(24,0,0,0);let s=Math.max(0,Math.floor((e-n)/1000));const f=v=>String(v).padStart(2,'0');return `<span class="cd" aria-label="Time left"><b>${f(Math.floor(s/3600))}</b><b>${f(Math.floor(s%3600/60))}</b><b>${f(s%60)}</b></span>`}
+function homeSections(){$('#home-sections').innerHTML=SECDEF.map(([k,t,s])=>{const items=SEC[k].map(id=>P.find(p=>p[0]==id)).filter(Boolean);const fl=k=='flash';return `<section class="hs${fl?' hs-flash':''}" id="sec-${k}" aria-label="${t.replace(/<[^>]+>/g,'')}"><div class="hs-h"><div><h2>${t}</h2><p class="sub">${s}</p></div>${fl?`<div id="cdw">${cd()}</div>`:`<button class="ic" onclick="flt('${CATLINK[k]}')">See all</button>`}</div><div class="hs-row">${items.map(card).join('')}</div></section>`}).join('')}
+homeSections();setInterval(()=>{const e=$('#cdw');if(e)e.innerHTML=cd()},1000);
+const dr=$('#dr');$('#cb').onclick=()=>dr.classList.toggle('o');$('#q').oninput=draw;draw();upd();
+$('#q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();goShop();e.target.blur()}};
+function fromURL(){const u=new URLSearchParams(location.search),c=u.get('cat')||'All',q=u.get('q');$('#q').value=q||'';const known=[...document.querySelectorAll('#chips .chip')].some(x=>x.textContent===c)||c in GRP||P.some(p=>p[2]===c);show(known?c:'All');const h=location.hash.slice(1);if(h)land(h==='shop'?'results':h)}
+addEventListener('load',fromURL);addEventListener('popstate',fromURL);
+addEventListener('pageshow',e=>{if(e.persisted){try{cart=JSON.parse(localStorage.getItem('cybernestCart')||'{}')}catch(x){cart={}}upd()}});
+</script><script src="motion.js" defer></script><script src="cookie-consent.js" defer></script></body></html>

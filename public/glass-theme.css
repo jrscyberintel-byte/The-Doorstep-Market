@@ -1,0 +1,211 @@
+/* The DoorStep Market — olive green and white theme.
+   Loaded on every page; the :root:root:root selector beats each page's own inline variables. */
+:root:root:root{
+  color-scheme:light;
+  --bur:#556b2f;--bur-2:#3f5023;--bur-hi:#5f7a28;--on-bur:#ffffff;--bur-tint:#f7f8f4;--bur-line:rgba(85,107,47,.16);
+  /* legacy variable names kept so every page's inline CSS picks up the new palette */
+  --green:var(--bur);--green-2:var(--bur-2);--green-hi:var(--bur-hi);--on-green:#fff;
+  --bg1:#fff;--bg2:#f7f8f4;--tx:#202419;--mute:#6f5a60;
+  --glass:#ffffff;--bd:rgba(85,107,47,.16);
+  --acc:var(--bur);--acc2:var(--bur-2);--tile:#ffffff;--ink:#202419;
+  --blue:var(--bur);--muted:#6f5a60;--line:rgba(85,107,47,.16);
+  --text:#202419;--accent:var(--bur);--panel:#fff;--bg:#fff;
+  --cn-glass:#ffffff;--cn-glass-strong:#fff;--cn-edge:rgba(85,107,47,.16);
+  --cn-shadow:0 10px 30px rgba(63,80,35,.10),inset 0 1px 0 rgba(255,255,255,.9);--cn-blue:var(--bur);
+}
+html body{
+  color:#202419!important;
+  background:#fff!important;
+}
+body:before,body:after{display:none!important}
+
+/* ---------- panels ---------- */
+.g,.card,.product,.hero,.promo,.perks>div,.features>div,.description,.shipping,.photo,form,.panel,.tile,.modal,.dropdown,.cart,.it,table,th,td,fieldset,details,summary,.glass,.rcard,.promo-bar{
+  background-color:var(--cn-glass)!important;border:1px solid var(--cn-edge)!important;
+  box-shadow:var(--cn-shadow);
+}
+.card,.product,.hero,.promo,.description,.features>div,.perks>div,.photo,.shipping{border-radius:22px}
+/* product photos sit on a clean white tile */
+.card .im,.photo,.rcard .ph{background:#fff!important;border:1px solid rgba(85,107,47,.10)!important;}
+.card .im img,.photo img,.hero img,.it img,.rcard img{background:transparent!important;border-radius:14px}
+.hero img,.it img{background:#fff!important}
+nav,nav.g{background:#fff!important;border:1px solid rgba(85,107,47,.18)!important;box-shadow:0 8px 26px rgba(63,80,35,.12),inset 0 1px 0 rgba(255,255,255,.9)}
+footer{background:transparent;color:#6f5a60}
+.footerlinks a{color:#6f5a60}.footerlinks a:hover{color:#556b2f}
+.hs-flash{background:linear-gradient(160deg,#f2f5ed,#ffffff)!important}
+.cat-tile{background:linear-gradient(160deg,#ffffff,#f2f5ed)!important}
+.cat-tile b{color:#202419!important}.cat-tile span:not(.ci){color:#556b2f!important}
+.cat-tile img{filter:drop-shadow(0 12px 16px rgba(63,80,35,.22))!important}
+.brand-tile span{color:#202419!important}.brand-h{color:#556b2f!important}
+.cat-h{border-bottom-color:rgba(85,107,47,.28)!important}.cat-h span{color:#6f5a60!important}
+
+/* ---------- text ---------- */
+nav b,.hero h1,h1,h2,h3,.card h3,.pr b,.brand,.logo,.price,.it div,.rcard,.cat-h h2,#dr{color:#202419!important}
+.hero p,.sub,.perks div,.perks>div,.card small,p,.muted,.crumb,.pr s,.was,.links,.notice,.cat-h span{color:#6f5a60}
+.perks b{color:#202419}
+nav a,nav a:hover{color:#6f5a60}nav a:hover{color:#556b2f}
+a{color:#556b2f;text-underline-offset:3px;transition:color .18s ease}
+.card h3 a{color:inherit!important}.card h3 a:hover{color:#556b2f!important}
+.eyebrow,.rcard span,.panel a,.bottom a,.back:not(.home-return){color:#556b2f!important}
+.bottom,.bottom a{color:#6f5a60!important}.bottom a:hover{color:#556b2f!important}
+.brand{color:#202419!important}
+::selection{background:#556b2f;color:#fff}
+:focus-visible{outline:2px solid #556b2f!important;outline-offset:3px}
+
+/* ---------- form fields ---------- */
+input,select,textarea,input.s,form.nl input,.field input{
+  background:#fff!important;color:#202419!important;border:1px solid rgba(85,107,47,.28)!important;
+  box-shadow:none;
+}
+input::placeholder,textarea::placeholder{color:#a08e93!important}
+input:focus,select:focus,textarea:focus{border-color:#556b2f!important;outline:2px solid rgba(85,107,47,.25)!important;outline-offset:1px}
+select option{background:#fff;color:#202419}
+label{color:#2f3424}
+
+/* ---------- BUTTONS: burgundy with white text ---------- */
+.btn,.btn2,.home-return,.ic,button.ic,.chip[aria-pressed=true],.brands button:hover{
+  background:linear-gradient(120deg,#5f7a28,#556b2f)!important;color:#fff!important;
+  border:1px solid rgba(63,80,35,.55)!important;box-shadow:0 8px 20px rgba(85,107,47,.25)!important;font-weight:700;
+}
+.btn:hover,.btn2:hover,.home-return:hover,.ic:hover{filter:brightness(1.1);background:linear-gradient(120deg,#778e4a,#566a2f)!important}
+.btn:disabled{opacity:.55}
+/* secondary buttons: white with a burgundy outline; they fill burgundy when selected */
+.chip,.brands button,.qty button,.q button,.btn.alt,.btn.secondary{
+  background:#fff!important;color:#556b2f!important;border:1px solid rgba(85,107,47,.5)!important;box-shadow:none!important;
+}
+.chip:hover,.qty button:hover,.q button:hover,.btn.alt:hover,.btn.secondary:hover{background:#f0f3eb!important}
+.chip[aria-pressed=true]{color:#fff!important}
+.brands button{background:linear-gradient(120deg,#5f7a28,#556b2f)!important;color:#fff!important;border-color:rgba(63,80,35,.55)!important}
+.btn,.btn2{color:#fff!important}
+a.btn,a.btn2,a.home-return{text-decoration:none!important;color:#fff!important}
+.home-return{margin:16px 18px 0;padding:10px 20px;border-radius:99px;display:inline-flex;align-items:center;gap:8px;font:700 14px/1.2 system-ui,-apple-system,Segoe UI,sans-serif}
+a.back.home-return{margin:0;padding:9px 18px}
+.back:not(.home-return){border-color:rgba(85,107,47,.45)!important}
+button{}
+
+/* ---------- small elements ---------- */
+.promo-bar span{background:#556b2f!important;color:#fff!important}
+.cd b{background:#556b2f;color:#fff;border:1px solid rgba(63,80,35,.4)}
+#dr{background:#fff!important;border:1px solid rgba(85,107,47,.18)!important;box-shadow:-14px 0 40px rgba(63,80,35,.22)!important}
+#dr .g{background:#f7f8f4!important}
+#toast{background:#556b2f!important;border:1px solid rgba(63,80,35,.6)!important;color:#fff!important;box-shadow:0 8px 28px rgba(63,80,35,.35)!important}
+.status{background:rgba(85,107,47,.08)!important;color:#3f5023}
+.added{background:rgba(85,107,47,.08)!important;border:1px solid rgba(85,107,47,.35)!important;color:#3f5023}
+.shipping{background:rgba(85,107,47,.05)!important}
+.specs td,.line{border-bottom-color:rgba(85,107,47,.14)!important}
+.specs td{background:transparent!important;border:0!important;border-bottom:1px solid rgba(85,107,47,.14)!important;box-shadow:none!important;}
+table,th,td{box-shadow:none}
+.msg{color:#779144}.msg.ok{color:#556b2f}
+.notice{background:#f7f8f4!important}
+.price,.pr b{color:#556b2f!important}
+hr{border-color:rgba(85,107,47,.14)}
+
+@media(hover:hover){.card:hover,.g:hover{box-shadow:0 16px 38px rgba(63,80,35,.18),0 0 0 1px rgba(85,107,47,.35),inset 0 1px 0 rgba(255,255,255,.9)}}
+@media(prefers-reduced-motion:no-preference){.card,.g,button,.btn,.ic,.chip{transition:background .2s ease,box-shadow .2s ease,transform .2s ease,filter .2s ease}}
+
+/* hide the animated aurora glows on the white background */
+.mo-aurora{display:none!important}
+
+/* logo image replaces the text title */
+.logo-img{display:block;height:46px;width:auto;max-width:100%}
+nav b{display:flex;align-items:center;font-size:0;line-height:0}
+nav b a,nav a.logo{display:flex;align-items:center;margin:0}
+nav .logo-img{height:44px}
+nav a.logo{margin-right:auto}
+.brand{display:inline-block;line-height:0}
+.brand .logo-img{height:58px}
+.top .brand .logo-img{height:50px}
+@media(max-width:600px){nav .logo-img{height:36px}.brand .logo-img{height:48px}}
+/* logo sizing fixes: bigger, and never squeezed out of the nav */
+nav b,nav a.logo{flex:0 0 auto}
+nav .logo-img{height:60px;max-width:none;width:auto;flex:0 0 auto}
+.brand .logo-img{height:76px;max-width:none}
+.top .brand .logo-img{height:64px}
+@media(max-width:600px){nav .logo-img{height:44px}.brand .logo-img{height:60px}.top .brand .logo-img{height:50px}}
+/* keep the logo link visible when the nav collapses on small screens */
+nav b a{display:flex!important}
+@media(max-width:600px){nav{gap:8px!important;padding:8px 10px!important}nav .logo-img{height:34px}input.s{width:64px!important;min-width:0}nav .ic,nav .account-link{padding:7px 9px!important;font-size:12px!important;white-space:nowrap}}
+
+.card,.product,.photo,.rcard,.hero img{background-color:#fff!important}
+.cat-h{border-bottom:2px solid rgba(85,107,47,.28)}
+footer{padding:14px 18px;margin-bottom:24px}
+.hs-h>div,.hs-h .sub{margin-left:0}.hs-h .sub{display:block;margin-top:4px}
+
+/* ---------- transparent scroll bars ---------- */
+*{scrollbar-width:thin;scrollbar-color:rgba(85,107,47,.4) transparent}
+::-webkit-scrollbar{width:10px;height:10px;background:transparent}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent!important}
+::-webkit-scrollbar-thumb{background:rgba(85,107,47,.35);border-radius:99px;border:2px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background:rgba(85,107,47,.6);background-clip:padding-box}
+
+/* ---------- product cards ---------- */
+.card,.rcard{background:#fff!important;border:1px solid rgba(85,107,47,.18)!important;box-shadow:0 8px 22px rgba(63,80,35,.08)!important}
+@media(hover:hover){.card:hover{box-shadow:0 14px 32px rgba(63,80,35,.16),0 0 0 1px rgba(85,107,47,.35)!important}}
+.hs-flash{box-shadow:none!important}
+
+/* ---------- legal pages: tables, placeholders, notices ---------- */
+table.lt{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px;box-shadow:none!important}
+table.lt th,table.lt td{text-align:left;vertical-align:top;padding:9px 12px;border:1px solid rgba(85,107,47,.16)!important;background:#fff!important;color:#2f3424;box-shadow:none!important}
+table.lt thead th{background:#f7f8f4!important;color:#556b2f}
+table.lt tbody th{width:32%;background:#f7f8f4!important;color:#556b2f}
+mark.todo{background:#fff3b0;color:#5a4300;padding:1px 6px;border-radius:6px;font-weight:600}
+.panel .notice{padding:14px 16px;border-radius:14px;margin:0 0 16px;color:#2f3424}
+.panel code{background:#f7f8f4;color:#556b2f;padding:1px 5px;border-radius:5px;font-size:12px}
+.panel li,.panel p{color:#2f3424}
+.panel h1,.panel h2{color:#556b2f!important}
+.panel{background:#fff!important}
+button.btn{cursor:pointer}
+
+/* ---------- opt-in checkboxes ---------- */
+label.chk{display:flex;gap:10px;align-items:flex-start;flex:1 1 100%;font-size:13px;line-height:1.45;font-weight:400;color:#2f3424;margin:10px 0 2px;cursor:pointer}
+label.chk input[type=checkbox]{flex:0 0 auto;width:18px;height:18px;min-width:18px;margin:2px 0 0;padding:0;accent-color:#556b2f}
+form.nl label.chk{color:#2f3424}
+
+/* ---------- cookie banner ---------- */
+.ck{position:fixed;left:0;right:0;bottom:0;z-index:100000;padding:12px;pointer-events:none}
+.ck-in{pointer-events:auto;max-width:980px;margin:0 auto;background:#fff;color:#202419;border:1px solid rgba(85,107,47,.35);border-radius:18px;box-shadow:0 14px 44px rgba(0,0,0,.45);padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+.ck-t{flex:1 1 380px}.ck-t b{font-size:15px;color:#556b2f}.ck-t p{margin:4px 0 0;color:#3f4337!important;font-size:13px}
+.ck-t a{color:#556b2f!important}
+.ck-opts{flex:1 1 100%;display:grid;gap:6px}.ck-opts[hidden]{display:none}
+.ck-opts label{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#202419}
+.ck-opts input{width:18px;height:18px;margin:1px 0 0;accent-color:#556b2f}
+.ck-b{display:flex;gap:8px;flex-wrap:wrap;flex:0 1 auto}
+.ck-btn{font:700 13px/1 system-ui,sans-serif;padding:11px 16px;border-radius:99px;cursor:pointer;border:1px solid #556b2f}
+.ck-pri{background:linear-gradient(120deg,#5f7a28,#556b2f)!important;color:#fff!important}
+.ck-sec{background:#fff!important;color:#556b2f!important}
+@media(max-width:600px){.ck-b{width:100%}.ck-btn{flex:1 1 auto}}
+
+main.wrap>h1{color:#556b2f!important}
+
+/* ========== v16: glass shine + smooth transitions ========== */
+:root{--ease:cubic-bezier(.22,.8,.24,1)}
+/* panels, nav and cart drawer: white with a soft edge */
+html body :is(.g,.panel):not(.card,.rcard,.photo,.cat-tile,.hs-flash,#dr,#toast,nav){
+  background:#fff!important;border:1px solid rgba(85,107,47,.16)!important;box-shadow:0 10px 28px rgba(63,80,35,.08)!important;
+}
+html body nav{background:#fff!important;border-color:rgba(85,107,47,.18)!important;box-shadow:0 8px 24px rgba(63,80,35,.1)!important}
+html body #dr{background:#fff!important}
+/* glossy buttons */
+html body :is(.btn,.btn2,.ic,.brands button,.chip[aria-pressed=true]):not(.alt,.secondary){
+  box-shadow:0 8px 20px rgba(63,80,35,.3),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -8px 14px rgba(23,29,11,.22)!important}
+
+@media(prefers-reduced-motion:no-preference){
+  /* page-to-page crossfade; the nav stays put */
+  @view-transition{navigation:auto}
+  body>nav{view-transition-name:site-nav}
+  ::view-transition-old(root){animation:vt-out .12s ease both}
+  ::view-transition-new(root){animation:vt-in .24s var(--ease) both}
+  ::view-transition-group(*){animation-duration:.2s;animation-timing-function:var(--ease)}
+  @keyframes vt-out{to{opacity:0}}
+  @keyframes vt-in{from{opacity:0;transform:translateY(10px)}}
+  html{scroll-behavior:smooth}
+  html body :is(a,button,.btn,.ic,.chip,.card,.rcard,.g,.cat-tile,.brand-tile,input,select,textarea){
+    transition:color .25s ease,background-color .25s ease,border-color .25s ease,box-shadow .35s var(--ease),transform .35s var(--ease),filter .25s ease,opacity .35s ease}
+  html.mo body .mo-rv{transition:opacity .6s var(--ease),transform .6s var(--ease),box-shadow .35s var(--ease),border-color .25s ease}
+  html.mo body .mo-rv.mo-tilting{transition:transform .16s ease-out,box-shadow .35s var(--ease),border-color .25s ease}
+  html body #dr{visibility:hidden;transition:transform .48s var(--ease),visibility 0s .48s}
+  html body #dr.o{visibility:visible;transition:transform .48s var(--ease)}
+  html body #toast{opacity:0;transition:transform .45s var(--ease),opacity .3s ease}
+  html body #toast.o{opacity:1}
+  details[open]>:not(summary),.added,.status:not([hidden]),.ck-opts:not([hidden]){animation:vt-in .35s var(--ease) both}
+}
